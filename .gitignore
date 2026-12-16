@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Ignore smoke test outputs and heavy PyTorch checkpoints
+runs_smoke/
+runs/checkpoints/
+*.pt
+*.pth
